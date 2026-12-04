@@ -12,3 +12,4 @@ Short guides for getting started with Git, SSH, Python, and Linux from the termi
 
 - [Files and directories](guides/linux-files.md) — navigate folders, list contents, and manage files and permissions.
 - [System monitoring and administration](guides/linux-system.md) — check resource usage, manage packages and services, and shut down or reboot.
+- [tmux](guides/tmux.md) — keep terminal sessions running and reconnect later.
